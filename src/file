@@ -1,0 +1,79 @@
+school/
+│
+├─ src/
+│  ├─ App.jsx
+│  ├─ main.jsx
+│  ├─ Layout.jsx
+│  │
+│  ├─ components/
+│  │   ├─ Navbar.jsx
+│  │   ├─ Sidebar.jsx
+│  │   ├─ TopMenu.jsx
+│  │   ├─ DashboardContent.jsx
+│  │   ├─ FloatingButton.jsx
+│  │   ├─ charts/
+│  │   │    ├─ IncomeChart.jsx
+│  │   │    ├─ OutcomeChart.jsx
+│  │   │    ├─ BookChart.jsx
+│  │   │    └─ StudentChart.jsx
+│  │   └─ cards/
+│  │        ├─ SummaryCard.jsx
+│  │        └─ SmallStatCard.jsx
+│  │
+│  ├─ pages/
+│  │   ├─ DashboardPage.jsx
+│  │   ├─ TrackingPage.jsx
+│  │   │
+│  │   ├─ students/
+│  │   │    ├─ StudentMain.jsx
+│  │   │    ├─ StudentRegister.jsx
+│  │   │    ├─ ClassManagement.jsx
+│  │   │    ├─ StudentDeadline.jsx
+│  │   │    ├─ StudentPayment.jsx
+│  │   │    ├─ StudentBook.jsx
+│  │   │    └─ StudentGraduated.jsx
+│  │   │
+│  │   ├─ stock/
+│  │   │    ├─ StockMain.jsx
+│  │   │    ├─ Category.jsx
+│  │   │    ├─ Product.jsx
+│  │   │    ├─ Pos.jsx
+│  │   │    └─ StockReport.jsx
+│  │   │
+│  │   ├─ employees/
+│  │   │    ├─ EmployeeMain.jsx
+│  │   │    ├─ EmployeeRegister.jsx
+│  │   │    ├─ EmployeeAttendance.jsx
+│  │   │    ├─ EmployeeSalary.jsx
+│  │   │    └─ EmployeeSchedule.jsx
+│  │   │
+│  │   ├─ investment/
+│  │   │    ├─ InvestmentMain.jsx
+│  │   │    ├─ Members.jsx
+│  │   │    ├─ PayingOther.jsx
+│  │   │    └─ PayingTable.jsx
+│  │   │
+│  │   └─ NotFound.jsx
+│  │
+│  ├─ styles/
+│  │   └─ index.css
+│  │
+│  ├─ assets/
+│  │   ├─ logo.svg
+│  │   ├─ icons/
+│  │   │    ├─ book.svg
+│  │   │    ├─ student.svg
+│  │   │    ├─ stock.svg
+│  │   │    ├─ employee.svg
+│  │   │    ├─ investment.svg
+│  │   │    └─ dashboard.svg
+│  │   └─ images/
+│  │        ├─ profile.jpg
+│  │        └─ sample.jpg
+│  │
+│  └─ utils/
+│      └─ data.js  → (mock data or API placeholder)
+│
+├─ index.html
+├─ package.json
+└─ tailwind.config.js
